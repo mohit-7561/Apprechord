@@ -1,0 +1,216 @@
+FUNCTIONALITY OF THE APP
+APP NAME: Apprechord
+
+A. App Colors & Design Language
+● Design Style: Classy, minimalistic, elegant.
+● Primary Colors:
+  https://www.instagram.com/reel/C5YYpI_vqAM/?igsh=ajgzY3RhZWMybGNi
+● Font Style: Clean (Inter / SF Pro Display)
+
+B. User Types at Sign-Up
+1. Solo Artist Login
+2. Group Artist Login (Band/Ensemble)
+   ○ One representative signs up, enters all member email IDs.
+3. Non-Artist Login (Venues, Clients, Event Managers)
+
+C. Signup Flow
+● Input Fields (Artist): Name, Age, Bio, Skills, Genre Tags, Portfolio, links of their music platform, photos and videos.
+● Input Fields (Non-Artist): Name, Venue Type, Contact Info, Budget Range, (space for photo of the venue, and a little detail about the venue when they are booking)
+● Invite System for Bands: Other artists receive invite email to verify & connect
+● Contract Agreement Page (Optional - for featured gigs)
+● (Note - Once the artist or non-artist has signed up on our platform, how will we get to know that they have logged in?)
+
+D. Core Features (Beta)
+
+1. Dashboard (Frontend & Backend)
+● Welcome page
+● Top navigation: Search | Messages | Notifications | Profile
+● Bottom bar: Home | Gigs | Post | Messages | Settings
+● Admin Panel (Backend): Manage users, gigs, feedback, content flags
+
+2. User Profiles
+● Artists:
+  ○ Profile Picture, Bio, Skill Tags, Genre, Location
+  ○ Portfolio section (SoundCloud, YouTube, Spotify links), teaching (online or offline)
+  ○ Reviews and ratings
+  ○ Availability calendar (both artist and non-artist)
+● Non-Artists:
+  ○ Venue/Client Description
+  ○ Event Type, Audience Info, Photos
+  ○ Availability calendar
+
+3. Gig Marketplace
+● Gigs listed by venues or clients
+● Filters: Type, Genre, Location, Budget, Date
+● Venue/Client can view artist availability and shortlist
+
+4. Messaging System / Calling
+● Push notification/email alert option
+● Backend moderation panel
+● Feedback page – if the client or artist has a query, they can send us a message on the feedback page (to be created), and we will get back within 2–4 hrs
+
+5. Collaboration Hub
+● Artists post collaboration requests or ads: Recording, jamming, to take part in a band etc.
+● Roles & expectations clearly defined (optional template)
+
+6. Reviews & Ratings
+● Post-gig ratings by clients/venues
+● Artists also review venue/experience
+● Show rating average on profile
+
+7. Calendar Availability
+● Artists and clients set availability
+● Integrated booking sync (Google Calendar integration later)
+
+8. Advanced Search & Filters (in premium)
+● Genre, Skill, Budget, Location, Availability, Type of Gig
+
+9. Portfolio Showcase
+● 3 uploads for free users
+● Up to 10 for Silver, 25 for Gold
+● Links: SoundCloud, YouTube, Spotify
+
+10. Rental Gear Section (NEW)
+● Marketplace for gear rental for artists
+● Filters: City, Gear Type, Availability
+● Booking & payment enabled (in future updates)
+
+11. Beat Selling by Artists (NEW)
+● Upload beats for sale/download
+● Option to mark as exclusive/non-exclusive
+● Platform commission setup
+
+12. Digital Contract Templates (Optional)
+● Artist–Venue contracts
+● E-signature option
+
+13. Gamification (Post-Beta)
+● Weekly challenges, leaderboards, achievement badges
+
+14. Blockchain Payments (Gold Tier Only - Optional)
+● Secure and transparent payment ledger
+● Smart contract activation on booking
+
+15. Mentorship & Studio/Store Integration (Future Phase)
+● Direct bookings with partnered studios
+● Mentorship booking slots from verified mentors
+
+16. Language & City Support
+● English initially
+● City-based filtering: Spotlight gigs by metro zones (Delhi, Mumbai, Chennai, etc.)
+
+17. User Dashboard (Post-login)
+● Edit profile
+● View gigs applied/posted
+● Payment history
+● Subscription settings (upgrade/downgrade plan)
+● Analytics (views, bookings, engagement)
+
+E. Freemium Access Logic (Artists)
+
+Free Tier:
+● Profile creation, up to 3 portfolio items
+● Apply to 3–5 gigs/month
+● Standard filters
+
+Silver Tier (₹199/month or ₹1999/year):
+● 7–8 gig applications/month
+● Up to 10 portfolio uploads
+● Profile analytics (views, clicks, saves)
+● Priority placement in searches
+● Verified skill badge eligibility
+● Collaboration within city
+● Availability calendar + email insights
+
+Gold Tier (₹499/month or ₹4999/year):
+● Everything in Silver
+● Unlimited applications
+● Featured listings, early access to high-profile gigs
+● Mentorship invites
+● Blockchain payments
+● Beat selling enabled
+● Custom profile QR/URL
+● Gig management dashboard
+
+F. Freemium Access Logic (Non-Artists)
+
+Free Tier:
+● Profile creation
+● Post up to 2 gigs/month
+● Basic artist search and filtering
+
+Silver Tier:
+● Post 5 gigs/month
+● Access to verified artist filters
+● Advanced filters (budget, availability, rating)
+● Contract templates
+● Priority artist recommendations
+
+Gold Tier:
+● Unlimited gig postings
+● Featured artist recommendations
+● Access to top-rated, exclusive artists
+● Verified venue badge
+● Custom branding tools (banner/photo/logo uploads)
+● Dashboard with insights
+
+FREEMIUM LOGIC (Access Matrix)
+
+Feature                        | Free | Silver (₹199/mo) | Gold (₹499/mo)
+----------------------------- | ---- | ---------------- | --------------
+Browse Gigs/Profiles          | ✅   | ✅                | ✅
+Apply for Gigs                | ✅ (5/mo) | ✅           | ✅ (Unlimited)
+Profile Analytics             | ❌   | Basic            | Advanced w/ engagement
+Verified Badge                | ❌   | ❌               | ✅
+Gear Rental                   | ✅   | ✅                | ✅
+Post Collaboration Projects   | ✅   | ✅                | ✅
+Mentorship Program            | ❌   | ❌               | ✅
+Contract Templates            | ❌   | ✅                | ✅
+Priority Search Placement     | ❌   | ✅               | Top Tier Ranking
+
+FREEMIUM FOR NON-ARTISTS
+
+Feature                        | Free | Silver (₹199/mo) | Gold (₹499/mo)
+----------------------------- | ---- | ---------------- | --------------
+Post Gigs                     | ✅ (2/mo) | ✅ (10/mo)   | Unlimited
+Filtered Search Access        | Basic | Advanced         | Premium Tier
+View Artist Reviews           | ✅   | ✅                | ✅
+Contract Templates            | ❌   | ✅                | ✅
+Verified Venue Badge          | ❌   | ✅                | ✅
+Custom Branding on Gigs       | ❌   | ❌               | ✅
+Book Gear for Events          | ✅   | ✅                | ✅
+
+TECHNICAL DIVISION: Frontend & Backend Tasks
+
+Frontend
+● Login/Signup flow
+● Freemium plan selector
+● UI components (cards, listings, chat UI)
+● Gig and profile detail pages
+● Navigation bar and dashboard pages
+● Gear rental UI
+● Messaging with live updates (WebSockets or Firebase)
+
+Backend
+● User authentication + type segregation (solo, group, non-artist)
+● Gig marketplace logic
+● Messaging system database structure
+● Freemium access and usage limits
+● Analytics tracking
+● Group login email linking
+● Gear rental booking system
+● Admin panel for moderation
+
+Design Style
+● Minimal, music-centric, clean UI
+● Glassmorphism on cards
+● Icons with gentle animations
+● Modern typography: Inter or DM Sans
+● Visual hierarchy with gradients + rounded buttons
+
+Final Notes for Beta
+This structure provides:
+● A complete flow for all user types
+● Monetization features in place
+● Music gear rentals & collaborations
+● Ready for full-stack implementation
