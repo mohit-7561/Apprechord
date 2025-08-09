@@ -56,7 +56,7 @@ export default function SignupScreen() {
       <Animated.View style={[styles.header, headerAnimatedStyle]}>
         <LinearGradient
           style={styles.backgroundGradient}
-          colors={[Colors.gradient.start, Colors.gradient.middle, Colors.gradient.end]}
+          colors={['#000000', '#0C1445', '#0047AB']} 
           start={{ x: 0, y: 0 }}
           end={{ x: 1, y: 1 }}
         >
@@ -101,6 +101,16 @@ export default function SignupScreen() {
             Select your account type
           </Animated.Text>
           
+          {/* Moving Text Component */}
+          <Animated.View 
+            entering={FadeInUp.duration(600).delay(200)}
+            style={styles.movingTextContainer}
+          >
+            <Text style={styles.movingText}>
+              🎵 Join the ultimate platform connecting musicians, bands, and venues! 🎵
+            </Text>
+          </Animated.View>
+          
           <Animated.View 
             style={styles.optionsContainer}
             entering={FadeInUp.delay(300).duration(800)}
@@ -110,12 +120,12 @@ export default function SignupScreen() {
               onPress={() => navigateToDetails('solo')}
             >
               <LinearGradient
-                colors={['rgba(139, 69, 19, 0.1)', 'rgba(139, 69, 19, 0.02)']}
+                colors={['rgba(0, 71, 171, 0.2)', 'rgba(0, 71, 171, 0.05)']}
                 style={styles.cardGradient}
               >
                 <View style={styles.cardContent}>
                   <View style={styles.optionIconContainer}>
-                    <Ionicons name="person" size={36} color={Colors.primary} />
+                    <Ionicons name="person" size={36} color="#0047AB" />
                   </View>
                   <Text style={styles.optionTitle}>Solo Artist</Text>
                   <Text style={styles.optionDescription}>
@@ -126,21 +136,21 @@ export default function SignupScreen() {
                   
                   <View style={styles.optionFeatures}>
                     <View style={styles.featureItem}>
-                      <Ionicons name="checkmark-circle" size={18} color={Colors.primary} />
+                      <Ionicons name="checkmark-circle" size={18} color="#0047AB" />
                       <Text style={styles.featureText}>Find gigs</Text>
                     </View>
                     <View style={styles.featureItem}>
-                      <Ionicons name="checkmark-circle" size={18} color={Colors.primary} />
+                      <Ionicons name="checkmark-circle" size={18} color="#0047AB" />
                       <Text style={styles.featureText}>Connect with bands</Text>
                     </View>
                     <View style={styles.featureItem}>
-                      <Ionicons name="checkmark-circle" size={18} color={Colors.primary} />
+                      <Ionicons name="checkmark-circle" size={18} color="#0047AB" />
                       <Text style={styles.featureText}>Showcase your talent</Text>
                     </View>
                   </View>
                   
                   <View style={styles.cardFooter}>
-                    <Ionicons name="arrow-forward-circle" size={24} color={Colors.primary} />
+                    <Ionicons name="arrow-forward-circle" size={24} color="#0047AB" />
                   </View>
                 </View>
               </LinearGradient>
@@ -151,12 +161,12 @@ export default function SignupScreen() {
               onPress={() => navigateToDetails('group')}
             >
               <LinearGradient
-                colors={['rgba(160, 82, 45, 0.1)', 'rgba(160, 82, 45, 0.02)']}
+                colors={['rgba(0, 71, 171, 0.2)', 'rgba(0, 71, 171, 0.05)']}
                 style={styles.cardGradient}
               >
                 <View style={styles.cardContent}>
                   <View style={[styles.optionIconContainer, styles.groupIcon]}>
-                    <Ionicons name="people" size={36} color={Colors.secondary} />
+                    <Ionicons name="people" size={36} color="#4169E1" />
                   </View>
                   <Text style={[styles.optionTitle, styles.groupTitle]}>Group/Band</Text>
                   <Text style={styles.optionDescription}>
@@ -167,21 +177,21 @@ export default function SignupScreen() {
                   
                   <View style={styles.optionFeatures}>
                     <View style={styles.featureItem}>
-                      <Ionicons name="checkmark-circle" size={18} color={Colors.secondary} />
+                      <Ionicons name="checkmark-circle" size={18} color="#4169E1" />
                       <Text style={styles.featureText}>Book venues</Text>
                     </View>
                     <View style={styles.featureItem}>
-                      <Ionicons name="checkmark-circle" size={18} color={Colors.secondary} />
+                      <Ionicons name="checkmark-circle" size={18} color="#4169E1" />
                       <Text style={styles.featureText}>Find new members</Text>
                     </View>
                     <View style={styles.featureItem}>
-                      <Ionicons name="checkmark-circle" size={18} color={Colors.secondary} />
+                      <Ionicons name="checkmark-circle" size={18} color="#4169E1" />
                       <Text style={styles.featureText}>Manage group calendar</Text>
                     </View>
                   </View>
                   
                   <View style={styles.cardFooter}>
-                    <Ionicons name="arrow-forward-circle" size={24} color={Colors.secondary} />
+                    <Ionicons name="arrow-forward-circle" size={24} color="#4169E1" />
                   </View>
                 </View>
               </LinearGradient>
@@ -192,12 +202,12 @@ export default function SignupScreen() {
               onPress={() => navigateToDetails('non-artist')}
             >
               <LinearGradient
-                colors={['rgba(205, 133, 63, 0.1)', 'rgba(205, 133, 63, 0.02)']}
+                colors={['rgba(0, 71, 171, 0.2)', 'rgba(0, 71, 171, 0.05)']}
                 style={styles.cardGradient}
               >
                 <View style={styles.cardContent}>
                   <View style={[styles.optionIconContainer, styles.venueIcon]}>
-                    <Ionicons name="business" size={36} color={Colors.accent} />
+                    <Ionicons name="business" size={36} color="#0047AB" />
                   </View>
                   <Text style={[styles.optionTitle, styles.venueTitle]}>Venue/Client</Text>
                   <Text style={styles.optionDescription}>
@@ -208,21 +218,21 @@ export default function SignupScreen() {
                   
                   <View style={styles.optionFeatures}>
                     <View style={styles.featureItem}>
-                      <Ionicons name="checkmark-circle" size={18} color={Colors.accent} />
+                      <Ionicons name="checkmark-circle" size={18} color="#0047AB" />
                       <Text style={styles.featureText}>Post gig opportunities</Text>
                     </View>
                     <View style={styles.featureItem}>
-                      <Ionicons name="checkmark-circle" size={18} color={Colors.accent} />
+                      <Ionicons name="checkmark-circle" size={18} color="#0047AB" />
                       <Text style={styles.featureText}>Find artists</Text>
                     </View>
                     <View style={styles.featureItem}>
-                      <Ionicons name="checkmark-circle" size={18} color={Colors.accent} />
+                      <Ionicons name="checkmark-circle" size={18} color="#0047AB" />
                       <Text style={styles.featureText}>Manage bookings</Text>
                     </View>
                   </View>
                   
                   <View style={styles.cardFooter}>
-                    <Ionicons name="arrow-forward-circle" size={24} color={Colors.accent} />
+                    <Ionicons name="arrow-forward-circle" size={24} color="#0047AB" />
                   </View>
                 </View>
               </LinearGradient>
@@ -247,7 +257,7 @@ export default function SignupScreen() {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: Colors.background.light,
+    backgroundColor: '#0A1929', // Deep navy background
   },
   header: {
     width: '100%',
@@ -257,7 +267,7 @@ const styles = StyleSheet.create({
     left: 0,
     zIndex: 10,
     overflow: 'hidden',
-    backgroundColor: Colors.background.light, // Add background color
+    backgroundColor: '#0A1929', // Deep navy background
   },
   backgroundGradient: {
     width: '100%',
@@ -325,28 +335,29 @@ const styles = StyleSheet.create({
     width: 70,
     height: 70,
     borderRadius: 35,
-    backgroundColor: 'rgba(139, 69, 19, 0.1)',
+    backgroundColor: 'rgba(0, 71, 171, 0.2)',
     justifyContent: 'center',
     alignItems: 'center',
     marginBottom: Layout.spacing.md,
+    marginTop: Layout.spacing.lg, // Added top margin to move icon down
   },
   groupIcon: {
-    backgroundColor: 'rgba(160, 82, 45, 0.1)',
+    backgroundColor: 'rgba(0, 71, 171, 0.2)',
   },
   venueIcon: {
-    backgroundColor: 'rgba(205, 133, 63, 0.1)',
+    backgroundColor: 'rgba(0, 71, 171, 0.2)',
   },
   optionTitle: {
     fontSize: Typography.fontSize.xl,
     fontWeight: '600',
-    color: Colors.primary, // Vibrant green
+    color: '#0047AB', // Cobalt blue
     marginBottom: Layout.spacing.xs,
   },
   groupTitle: {
-    color: Colors.secondary, // Darker green
+    color: '#4169E1', // Royal blue
   },
   venueTitle: {
-    color: Colors.accent, // Bright green
+    color: '#0047AB', // Cobalt blue
   },
   optionDescription: {
     fontSize: Typography.fontSize.sm,
@@ -356,7 +367,7 @@ const styles = StyleSheet.create({
   },
   divider: {
     height: 1,
-    backgroundColor: 'rgba(0,255,136,0.15)', // Subtle green divider
+    backgroundColor: 'rgba(0, 71, 171, 0.25)', // Subtle blue divider
     marginVertical: Layout.spacing.md,
   },
   optionFeatures: {
@@ -390,7 +401,7 @@ const styles = StyleSheet.create({
   loginLink: {
     fontSize: Typography.fontSize.md,
     fontWeight: '600',
-    color: Colors.primary,
+    color: '#4169E1', // Royal blue
   },
   musicNote: {
     position: 'absolute',
@@ -402,5 +413,22 @@ const styles = StyleSheet.create({
   musicNote2: {
     bottom: 40,
     right: 60,
+  },
+  movingTextContainer: {
+    backgroundColor: 'rgba(0, 71, 171, 0.1)',
+    borderRadius: Layout.borderRadius.large,
+    padding: Layout.spacing.md,
+    marginHorizontal: Layout.spacing.md,
+    marginBottom: Layout.spacing.lg,
+    borderWidth: 1,
+    borderColor: 'rgba(0, 71, 171, 0.2)',
+  },
+  movingText: {
+    fontSize: Typography.fontSize.md,
+    color: '#FFFFFF',
+    textAlign: 'center',
+    fontWeight: '500',
+    letterSpacing: 0.3,
+    lineHeight: 22,
   },
 }); 

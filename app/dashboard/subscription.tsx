@@ -253,7 +253,7 @@ export default function SubscriptionScreen() {
           <Ionicons 
             name="grid" 
             size={18} 
-            color={viewMode === 'cards' ? Colors.primary : Colors.text.secondary} 
+            color={viewMode === 'cards' ? '#0047AB' : Colors.text.secondary} 
           />
           <Text 
             style={[
@@ -274,7 +274,7 @@ export default function SubscriptionScreen() {
           <Ionicons 
             name="list" 
             size={18} 
-            color={viewMode === 'comparison' ? Colors.primary : Colors.text.secondary} 
+            color={viewMode === 'comparison' ? '#0047AB' : Colors.text.secondary} 
           />
           <Text 
             style={[
@@ -315,7 +315,7 @@ export default function SubscriptionScreen() {
                       style={[
                         styles.planCard,
                         plan.id === 'free' && { 
-                          borderColor: Colors.primary, 
+                          borderColor: '#0047AB', 
                           borderWidth: 2,
                           backgroundColor: 'rgba(10, 10, 10, 0.98)', // Dark background
                         },
@@ -324,7 +324,7 @@ export default function SubscriptionScreen() {
                         selectedPlanId === plan.id && {
                           borderColor: Colors.gradient.end,
                           borderWidth: 3,
-                          shadowColor: Colors.primary,
+                          shadowColor: '#0047AB',
                           shadowOffset: { width: 0, height: 4 },
                           shadowOpacity: 0.3,
                           shadowRadius: 5,
@@ -378,7 +378,7 @@ export default function SubscriptionScreen() {
                       rounded={true}
                       style={[
                         styles.planButton,
-                        plan.disabled && { backgroundColor: 'rgba(0, 255, 136, 0.2)' }
+                        plan.disabled && { backgroundColor: 'rgba(0, 71, 171, 0.2)' }
                       ]}
                       textStyle={plan.disabled ? { color: Colors.text.primary } : undefined}
                       colors={
@@ -467,7 +467,7 @@ const styles = StyleSheet.create({
     fontFamily: Typography.fontFamily.primary,
   },
   viewToggleTextActive: {
-    color: Colors.primary,
+    color: '#0047AB',
     fontWeight: '600',
   },
   content: {
@@ -492,11 +492,11 @@ const styles = StyleSheet.create({
     borderColor: 'rgba(0,0,0,0.05)', // Light border for all cards
   },
   freePlanCard: {
-    borderColor: Colors.primary,
+    borderColor: '#0047AB',
     borderWidth: 2,
   },
   recommendedCard: {
-    borderColor: Colors.primary,
+    borderColor: '#0047AB',
     borderWidth: 2,
   },
   selectedCard: {
@@ -590,7 +590,7 @@ const styles = StyleSheet.create({
   },
   featureValueText: {
     fontSize: Typography.fontSize.sm,
-    color: Colors.primary,
+    color: '#0047AB',
     fontWeight: '600',
     fontFamily: Typography.fontFamily.primary,
   },
@@ -661,7 +661,7 @@ const styles = StyleSheet.create({
   categoryText: {
     fontSize: Typography.fontSize.md,
     fontWeight: '600',
-    color: Colors.primary,
+    color: '#0047AB',
     fontFamily: Typography.fontFamily.primary,
   },
   featureRow: {

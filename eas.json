@@ -11,15 +11,19 @@
       "distribution": "internal",
       "android": {
         "buildType": "apk"
-      },
-      "ios": {
-        "simulator": false
+      }
+    },
+    "standalone": {
+      "android": {
+        "buildType": "apk",
+        "image": "latest",
+        "env": {
+          "EXPO_NO_DOTENV": "1"
+        }
       }
     },
     "production": {
-      "android": {
-        "buildType": "app-bundle"
-      }
+      "autoIncrement": true
     }
   },
   "submit": {

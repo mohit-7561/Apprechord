@@ -32,6 +32,8 @@ export default function LoginScreen() {
     router.replace('/dashboard');
   };
 
+
+
   return (
     <SafeAreaView style={styles.container}>
       <StatusBar barStyle="light-content" />
@@ -49,7 +51,7 @@ export default function LoginScreen() {
               style={styles.backButton}
               onPress={() => router.back()}
             >
-              <Ionicons name="chevron-back" size={28} color={Colors.primary} />
+              <Ionicons name="chevron-back" size={28} color="#0047AB" />
             </TouchableOpacity>
           </View>
 
@@ -57,12 +59,14 @@ export default function LoginScreen() {
           <View style={styles.content}>
             <Animated.View entering={FadeInDown.duration(800).delay(100)}>
               <View style={styles.logoContainer}>
-                <Ionicons name="musical-notes" size={56} color={Colors.primary} />
+                <Ionicons name="musical-notes" size={56} color="#0047AB" />
                 <View style={styles.logoUnderline} />
               </View>
               <Text style={styles.title}>Welcome to Apprechord</Text>
               <Text style={styles.subtitle}>Connect with artists and venues</Text>
             </Animated.View>
+
+
 
             <Animated.View 
               style={styles.form}
@@ -71,7 +75,7 @@ export default function LoginScreen() {
               {/* Email Input */}
               <View style={styles.inputContainer}>
                 <View style={styles.inputWrapper}>
-                  <Ionicons name="mail-outline" size={20} color={Colors.primary} style={styles.inputIcon} />
+                  <Ionicons name="mail-outline" size={20} color="#0047AB" style={styles.inputIcon} />
                   <TextInput
                     style={styles.input}
                     value={email}
@@ -87,7 +91,7 @@ export default function LoginScreen() {
               {/* Password Input */}
               <View style={styles.inputContainer}>
                 <View style={styles.inputWrapper}>
-                  <Ionicons name="lock-closed-outline" size={20} color={Colors.primary} style={styles.inputIcon} />
+                  <Ionicons name="lock-closed-outline" size={20} color="#0047AB" style={styles.inputIcon} />
                   <TextInput
                     style={styles.input}
                     value={password}
@@ -121,8 +125,28 @@ export default function LoginScreen() {
                 activeOpacity={0.8}
               >
                 <Text style={styles.loginButtonText}>Sign In</Text>
-                <Ionicons name="arrow-forward" size={20} color={Colors.text.dark} />
+                <Ionicons name="arrow-forward" size={20} color="#FFFFFF" />
               </TouchableOpacity>
+
+              {/* Divider */}
+              <View style={styles.dividerContainer}>
+                <View style={styles.divider} />
+                <Text style={styles.dividerText}>or</Text>
+                <View style={styles.divider} />
+              </View>
+
+              {/* Social Login Options */}
+              <View style={styles.socialLoginContainer}>
+                <TouchableOpacity style={styles.socialButton}>
+                  <Ionicons name="logo-google" size={20} color="#FFFFFF" />
+                  <Text style={styles.socialButtonText}>Continue with Google</Text>
+                </TouchableOpacity>
+                
+                <TouchableOpacity style={styles.socialButton}>
+                  <Ionicons name="logo-apple" size={20} color="#FFFFFF" />
+                  <Text style={styles.socialButtonText}>Continue with Apple</Text>
+                </TouchableOpacity>
+              </View>
             </Animated.View>
 
             <Animated.View 
@@ -147,7 +171,7 @@ export default function LoginScreen() {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: Colors.background.light,
+    backgroundColor: '#0A1929', // Deep navy background
   },
   scrollContent: {
     flexGrow: 1,
@@ -163,7 +187,7 @@ const styles = StyleSheet.create({
     width: 44,
     height: 44,
     borderRadius: 22,
-    backgroundColor: 'rgba(0,255,136,0.1)',
+    backgroundColor: 'rgba(0, 71, 171, 0.2)',
     justifyContent: 'center',
     alignItems: 'center',
     marginTop: 16,
@@ -171,7 +195,7 @@ const styles = StyleSheet.create({
   content: {
     flex: 1,
     paddingHorizontal: Layout.spacing.xl,
-    paddingTop: '10%',
+    paddingTop: '5%',
   },
   logoContainer: {
     alignItems: 'center',
@@ -180,7 +204,7 @@ const styles = StyleSheet.create({
   logoUnderline: {
     width: 48,
     height: 4,
-    backgroundColor: Colors.primary,
+    backgroundColor: '#0047AB',
     borderRadius: 2,
     marginTop: 8,
     alignSelf: 'center',
@@ -196,9 +220,10 @@ const styles = StyleSheet.create({
     fontSize: Typography.fontSize.md,
     color: Colors.text.light,
     textAlign: 'center',
-    marginBottom: Layout.spacing.xl * 2,
+    marginBottom: Layout.spacing.xl,
     opacity: 0.9,
   },
+
   form: {
     width: '100%',
   },
@@ -213,7 +238,7 @@ const styles = StyleSheet.create({
     paddingHorizontal: Layout.spacing.md,
     paddingVertical: Layout.spacing.sm,
     borderWidth: 1,
-    borderColor: 'rgba(0,255,136,0.15)',
+    borderColor: 'rgba(0, 71, 171, 0.25)',
   },
   inputIcon: {
     marginRight: Layout.spacing.sm,
@@ -229,37 +254,72 @@ const styles = StyleSheet.create({
   },
   forgotPassword: {
     alignSelf: 'flex-end',
-    marginBottom: Layout.spacing.xl,
+    marginBottom: Layout.spacing.lg,
     marginTop: Layout.spacing.sm,
   },
   forgotPasswordText: {
     fontSize: Typography.fontSize.sm,
-    color: Colors.text.secondary,
+    color: '#4169E1', // Royal blue
   },
   loginButton: {
-    backgroundColor: Colors.primary,
+    backgroundColor: '#0047AB', // Cobalt blue
     borderRadius: Layout.borderRadius.large,
     flexDirection: 'row',
     alignItems: 'center',
     justifyContent: 'center',
-    paddingVertical: Layout.spacing.lg,
+    paddingVertical: Layout.spacing.md, // Reduced padding to make button thinner
     marginTop: Layout.spacing.lg,
     marginBottom: Layout.spacing.md,
-    shadowColor: Colors.primary,
+    shadowColor: '#0047AB',
     shadowOffset: { width: 0, height: 4 },
     shadowOpacity: 0.2,
     shadowRadius: 8,
     elevation: 4,
   },
   loginButtonText: {
-    color: Colors.text.dark,
+    color: '#FFFFFF',
     fontSize: Typography.fontSize.lg,
     fontWeight: '600',
     marginRight: Layout.spacing.sm,
   },
+  dividerContainer: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    marginVertical: Layout.spacing.lg,
+  },
+  divider: {
+    flex: 1,
+    height: 1,
+    backgroundColor: 'rgba(255, 255, 255, 0.1)',
+  },
+  dividerText: {
+    color: Colors.text.secondary,
+    fontSize: Typography.fontSize.sm,
+    marginHorizontal: Layout.spacing.md,
+  },
+  socialLoginContainer: {
+    marginBottom: Layout.spacing.lg,
+  },
+  socialButton: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    justifyContent: 'center',
+    backgroundColor: 'rgba(10, 10, 10, 0.98)',
+    borderRadius: Layout.borderRadius.large,
+    paddingVertical: Layout.spacing.md,
+    marginBottom: Layout.spacing.sm,
+    borderWidth: 1,
+    borderColor: 'rgba(0, 71, 171, 0.25)',
+  },
+  socialButtonText: {
+    color: Colors.text.primary,
+    fontSize: Typography.fontSize.md,
+    fontWeight: '500',
+    marginLeft: Layout.spacing.sm,
+  },
   footer: {
     marginTop: 'auto',
-    paddingTop: Layout.spacing.xl * 2,
+    paddingTop: Layout.spacing.xl,
     paddingBottom: Layout.spacing.xl,
   },
   signupContainer: {
@@ -276,6 +336,6 @@ const styles = StyleSheet.create({
   signupLink: {
     fontSize: Typography.fontSize.md,
     fontWeight: '600',
-    color: Colors.text.primary, // White text for better visibility
+    color: '#0047AB', // Cobalt blue
   }
 }); 

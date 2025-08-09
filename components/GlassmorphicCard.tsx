@@ -114,9 +114,9 @@ const styles = StyleSheet.create({
     overflow: 'hidden',
     borderRadius: 16,
     borderWidth: 1,
-    borderColor: 'rgba(0, 112, 243, 0.25)', // Updated to blue
-    backgroundColor: 'rgba(0, 112, 243, 0.1)', // Updated to blue
-    shadowColor: 'rgba(0, 0, 0, 0.2)',
+    borderColor: 'rgba(0, 71, 171, 0.25)', // Updated to cobalt blue
+    backgroundColor: 'rgba(0, 71, 171, 0.1)', // Updated to cobalt blue
+    shadowColor: 'rgba(0, 0, 0, 0.3)',
     shadowOffset: { width: 0, height: 8 },
     shadowOpacity: 0.15,
     shadowRadius: 12,
@@ -127,7 +127,7 @@ const styles = StyleSheet.create({
     borderRadius: 12,
     borderWidth: 2,
     borderColor: Colors.gradient.start,
-    backgroundColor: 'rgba(0, 112, 243, 0.08)', // Blue with transparency
+    backgroundColor: 'rgba(0, 71, 171, 0.08)', // Cobalt blue with transparency
     shadowColor: Colors.text.dark,
     shadowOffset: { width: 0, height: 6 },
     shadowOpacity: 0.2,
@@ -143,7 +143,7 @@ const styles = StyleSheet.create({
     borderRadius: 16,
     borderWidth: 1.5,
     borderColor: Colors.artistic.brass,
-    backgroundColor: 'rgba(121, 40, 202, 0.08)', // Purple with transparency
+    backgroundColor: 'rgba(0, 31, 63, 0.08)', // Navy blue with transparency
     shadowColor: Colors.artistic.vinyl,
     shadowOffset: { width: 0, height: 8 },
     shadowOpacity: 0.25,

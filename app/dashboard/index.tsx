@@ -77,17 +77,17 @@ export default function DashboardScreen() {
           <Text style={styles.sectionTitle}>Quick Actions</Text>
           <View style={styles.quickActions}>
             <TouchableOpacity style={styles.actionCard}>
-              <Ionicons name="musical-notes" size={32} color={Colors.primary} />
+              <Ionicons name="musical-notes" size={32} color="#0047AB" />
               <Text style={styles.actionText}>Find Gigs</Text>
             </TouchableOpacity>
             
             <TouchableOpacity style={styles.actionCard}>
-              <Ionicons name="people" size={32} color={Colors.primary} />
+              <Ionicons name="people" size={32} color="#0047AB" />
               <Text style={styles.actionText} numberOfLines={1}>Collaborate</Text>
             </TouchableOpacity>
             
             <TouchableOpacity style={styles.actionCard}>
-              <Ionicons name="mic" size={32} color={Colors.primary} />
+              <Ionicons name="mic" size={32} color="#0047AB" />
               <Text style={styles.actionText}>Post a Gig</Text>
             </TouchableOpacity>
           </View>
@@ -152,7 +152,7 @@ const styles = StyleSheet.create({
   },
   welcomeSection: {
     padding: Layout.spacing.lg,
-    backgroundColor: Colors.primary,
+    backgroundColor: '#0047AB',
   },
   welcomeText: {
     fontSize: Typography.fontSize.xl,
@@ -184,7 +184,7 @@ const styles = StyleSheet.create({
     alignItems: 'center',
     width: '30%',
     borderWidth: 1,
-    borderColor: 'rgba(0,255,136,0.15)', // Subtle green border
+    borderColor: 'rgba(0, 71, 171, 0.15)', // Subtle blue border
   },
   actionText: {
     marginTop: Layout.spacing.sm,
@@ -204,7 +204,7 @@ const styles = StyleSheet.create({
     shadowOpacity: 0.1,
     shadowRadius: 2,
     borderWidth: 1,
-    borderColor: 'rgba(0,255,136,0.15)', // Subtle green border
+    borderColor: 'rgba(0, 71, 171, 0.15)', // Subtle blue border
   },
   gigImage: {
     width: '100%',
@@ -233,7 +233,7 @@ const styles = StyleSheet.create({
   },
   gigPriceTag: {
     alignSelf: 'flex-start',
-    backgroundColor: 'rgba(0,255,136,0.2)', // Green background
+    backgroundColor: 'rgba(0, 71, 171, 0.2)', // Blue background
     paddingHorizontal: Layout.spacing.sm,
     paddingVertical: 2,
     borderRadius: Layout.borderRadius.small,

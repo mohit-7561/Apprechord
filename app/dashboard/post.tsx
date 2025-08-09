@@ -32,6 +32,34 @@ export default function PostScreen() {
     router.back();
   };
 
+  // Function to automatically format date input
+  const formatDateInput = (text: string) => {
+    // Remove all non-digit characters
+    const cleaned = text.replace(/\D/g, '');
+    
+    // Limit to 8 digits (DDMMYYYY)
+    const limited = cleaned.slice(0, 8);
+    
+    // Format the date with automatic slashes
+    let formatted = '';
+    if (limited.length >= 1) {
+      formatted += limited.slice(0, 2);
+    }
+    if (limited.length >= 3) {
+      formatted += '/' + limited.slice(2, 4);
+    }
+    if (limited.length >= 5) {
+      formatted += '/' + limited.slice(4, 8);
+    }
+    
+    return formatted;
+  };
+
+  const handleDateChange = (text: string) => {
+    const formatted = formatDateInput(text);
+    setDate(formatted);
+  };
+
   return (
     <SafeAreaView style={styles.container}>
       <View style={styles.header}>
@@ -56,7 +84,7 @@ export default function PostScreen() {
             <Ionicons
               name="musical-notes"
               size={20}
-              color={postType === 'gig' ? Colors.primary : Colors.text.primary}
+              color={postType === 'gig' ? '#0047AB' : Colors.text.primary}
             />
             <Text
               style={[
@@ -78,11 +106,11 @@ export default function PostScreen() {
             <Ionicons
               name="people"
               size={20}
-              color={
-                postType === 'collaboration'
-                  ? Colors.primary
-                  : Colors.text.primary
-              }
+                              color={
+                  postType === 'collaboration'
+                    ? '#0047AB'
+                    : Colors.text.primary
+                }
             />
             <Text
               style={[
@@ -135,9 +163,11 @@ export default function PostScreen() {
             <TextInput
               style={styles.input}
               value={date}
-              onChangeText={setDate}
+              onChangeText={handleDateChange}
               placeholder="DD/MM/YYYY"
               placeholderTextColor={Colors.text.secondary}
+              keyboardType="numeric"
+              maxLength={10}
             />
           </View>
 
@@ -157,8 +187,8 @@ export default function PostScreen() {
             <Switch
               value={isPaid}
               onValueChange={setIsPaid}
-              trackColor={{ false: '#DDDDDD', true: `${Colors.primary}80` }}
-              thumbColor={isPaid ? Colors.primary : '#f4f3f4'}
+              trackColor={{ false: '#DDDDDD', true: 'rgba(0, 71, 171, 0.5)' }}
+              thumbColor={isPaid ? '#0047AB' : '#f4f3f4'}
             />
           </View>
 
@@ -180,7 +210,7 @@ export default function PostScreen() {
         <View style={styles.formSection}>
           <Text style={styles.sectionTitle}>Add Media</Text>
           <TouchableOpacity style={styles.uploadButton}>
-            <Ionicons name="image" size={24} color={Colors.primary} />
+            <Ionicons name="image" size={24} color="#0047AB" />
             <Text style={styles.uploadButtonText}>Upload Images</Text>
           </TouchableOpacity>
         </View>
@@ -205,7 +235,7 @@ const styles = StyleSheet.create({
     paddingHorizontal: Layout.spacing.lg,
     paddingVertical: Layout.spacing.md,
     borderBottomWidth: 1,
-    borderBottomColor: '#EEEEEE',
+    borderBottomColor: 'rgba(0, 71, 171, 0.25)',
   },
   headerTitle: {
     fontSize: Typography.fontSize.lg,
@@ -213,7 +243,7 @@ const styles = StyleSheet.create({
     color: Colors.text.primary,
   },
   postButton: {
-    color: Colors.primary,
+    color: '#0047AB',
     fontSize: Typography.fontSize.md,
     fontWeight: '600',
   },
@@ -234,11 +264,11 @@ const styles = StyleSheet.create({
     backgroundColor: 'rgba(20, 20, 20, 0.95)',
     marginRight: Layout.spacing.md,
     borderWidth: 1,
-    borderColor: 'rgba(0,255,136,0.15)',
+    borderColor: 'rgba(0, 71, 171, 0.15)',
   },
   activePostTypeButton: {
-    backgroundColor: `${Colors.primary}15`,
-    borderColor: Colors.primary,
+    backgroundColor: 'rgba(0, 71, 171, 0.1)',
+    borderColor: '#0047AB',
   },
   postTypeText: {
     marginLeft: Layout.spacing.xs,
@@ -246,7 +276,7 @@ const styles = StyleSheet.create({
     color: Colors.text.primary,
   },
   activePostTypeText: {
-    color: Colors.primary,
+    color: '#0047AB',
     fontWeight: '500',
   },
   formSection: {
@@ -269,10 +299,12 @@ const styles = StyleSheet.create({
   },
   input: {
     borderWidth: 1,
-    borderColor: '#DDDDDD',
+    borderColor: 'rgba(0, 71, 171, 0.25)',
     borderRadius: Layout.borderRadius.small,
     padding: Layout.spacing.md,
     fontSize: Typography.fontSize.md,
+    color: Colors.text.primary,
+    backgroundColor: 'rgba(20, 20, 20, 0.95)',
   },
   textArea: {
     minHeight: 100,
@@ -289,18 +321,18 @@ const styles = StyleSheet.create({
     alignItems: 'center',
     justifyContent: 'center',
     borderWidth: 1,
-    borderColor: Colors.primary,
+    borderColor: 'rgba(0, 71, 171, 0.5)',
     borderStyle: 'dashed',
     borderRadius: Layout.borderRadius.medium,
     padding: Layout.spacing.lg,
   },
   uploadButtonText: {
     marginLeft: Layout.spacing.sm,
-    color: Colors.primary,
+    color: '#0047AB',
     fontSize: Typography.fontSize.md,
   },
   submitButton: {
-    backgroundColor: Colors.primary,
+    backgroundColor: '#0047AB',
     paddingVertical: Layout.spacing.md,
     borderRadius: Layout.borderRadius.medium,
     alignItems: 'center',

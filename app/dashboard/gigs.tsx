@@ -106,7 +106,7 @@ export default function GigsScreen() {
         animatePress={true}
       >
         <View style={styles.gigImagePlaceholder}>
-          <Ionicons name="musical-notes" size={32} color={Colors.primary} />
+          <Ionicons name="musical-notes" size={32} color="#0047AB" />
         </View>
         <View style={styles.gigInfo}>
           <Text style={styles.gigTitle}>{item.title}</Text>
@@ -211,7 +211,7 @@ const styles = StyleSheet.create({
     borderColor: Colors.glass.border,
   },
   activeFilterChip: {
-    backgroundColor: Colors.primary,
+    backgroundColor: '#0047AB',
   },
   filterChipText: {
     fontSize: Typography.fontSize.sm,
@@ -293,7 +293,7 @@ const styles = StyleSheet.create({
   gigPrice: {
     fontSize: Typography.fontSize.md,
     fontWeight: '500',
-    color: Colors.primary,
+    color: '#0047AB',
     fontFamily: Typography.fontFamily.primary,
   },
   applyButton: {

@@ -121,15 +121,15 @@ export default function NotificationsScreen() {
   const getNotificationColor = (type: string) => {
     switch (type) {
       case 'gig':
-        return Colors.primary;
+        return '#0047AB';
       case 'collaboration':
-        return Colors.secondary;
+        return '#4169E1';
       case 'message':
-        return Colors.accent;
+        return '#0047AB';
       case 'system':
         return Colors.text.secondary;
       default:
-        return Colors.primary;
+        return '#0047AB';
     }
   };
 
@@ -175,7 +175,7 @@ export default function NotificationsScreen() {
               onPress={() => console.log(`Action: ${item.action} for notification ${item.id}`)}
             >
               <Text style={styles.actionButtonText}>{item.action}</Text>
-              <Ionicons name="arrow-forward" size={16} color={Colors.primary} />
+              <Ionicons name="arrow-forward" size={16} color="#0047AB" />
             </TouchableOpacity>
           )}
         </LinearGradient>
@@ -213,7 +213,7 @@ export default function NotificationsScreen() {
             style={styles.emptyState}
             entering={FadeInUp.delay(200)}
           >
-            <Ionicons name="notifications-off" size={64} color={Colors.primary} />
+            <Ionicons name="notifications-off" size={64} color="#0047AB" />
             <Text style={styles.emptyTitle}>No notifications</Text>
             <Text style={styles.emptySubtitle}>
               {searchQuery ? 'Try adjusting your search terms' : 'You\'re all caught up!'}
@@ -264,7 +264,7 @@ const styles = StyleSheet.create({
   },
   unreadNotification: {
     borderLeftWidth: 4,
-    borderLeftColor: Colors.primary,
+    borderLeftColor: '#0047AB',
   },
   cardGradient: {
     padding: Layout.spacing.lg,
@@ -278,7 +278,7 @@ const styles = StyleSheet.create({
     width: 40,
     height: 40,
     borderRadius: 20,
-    backgroundColor: 'rgba(0,255,136,0.1)',
+    backgroundColor: 'rgba(0, 71, 171, 0.1)',
     alignItems: 'center',
     justifyContent: 'center',
     marginRight: Layout.spacing.sm,
@@ -300,7 +300,7 @@ const styles = StyleSheet.create({
     width: 8,
     height: 8,
     borderRadius: 4,
-    backgroundColor: Colors.primary,
+    backgroundColor: '#0047AB',
   },
   notificationMessage: {
     fontSize: Typography.fontSize.sm,
@@ -312,7 +312,7 @@ const styles = StyleSheet.create({
     flexDirection: 'row',
     alignItems: 'center',
     alignSelf: 'flex-start',
-    backgroundColor: 'rgba(0,255,136,0.1)',
+    backgroundColor: 'rgba(0, 71, 171, 0.1)',
     paddingHorizontal: Layout.spacing.md,
     paddingVertical: Layout.spacing.xs,
     borderRadius: Layout.borderRadius.medium,
@@ -320,7 +320,7 @@ const styles = StyleSheet.create({
   actionButtonText: {
     fontSize: Typography.fontSize.sm,
     fontWeight: '500',
-    color: Colors.primary,
+    color: '#0047AB',
     marginRight: Layout.spacing.xs,
   },
   emptyState: {

@@ -104,9 +104,9 @@ export default function CollaborationScreen() {
   const getUrgencyColor = (urgency?: string) => {
     switch (urgency) {
       case 'high': return '#FF4444';
-      case 'medium': return '#FFD700';
-      case 'low': return '#00FF88';
-      default: return Colors.primary;
+      case 'medium': return '#FF8C00';
+      case 'low': return '#4169E1';
+      default: return '#0047AB';
     }
   };
 
@@ -128,7 +128,7 @@ export default function CollaborationScreen() {
           <View style={styles.cardHeader}>
             <View style={styles.posterInfo}>
               <View style={styles.avatar}>
-                <Ionicons name="person" size={20} color={Colors.primary} />
+                <Ionicons name="person" size={20} color="#0047AB" />
               </View>
               <View>
                 <Text style={styles.posterName}>{collab.postedBy}</Text>
@@ -150,24 +150,24 @@ export default function CollaborationScreen() {
           
           {/* Compensation */}
           <View style={styles.compensationContainer}>
-            <Ionicons name="cash" size={16} color={Colors.primary} />
+            <Ionicons name="cash" size={16} color="#0047AB" />
             <Text style={styles.compensationText}>{collab.compensation}</Text>
           </View>
           
           {/* Tags */}
           <View style={styles.tagsContainer}>
             <View style={styles.tag}>
-              <Ionicons name="location" size={12} color={Colors.primary} />
+              <Ionicons name="location" size={12} color="#0047AB" />
               <Text style={styles.tagText}>{collab.location}</Text>
             </View>
             
             <View style={styles.tag}>
-              <Ionicons name="musical-notes" size={12} color={Colors.primary} />
+              <Ionicons name="musical-notes" size={12} color="#0047AB" />
               <Text style={styles.tagText}>{collab.genre}</Text>
             </View>
             
             <View style={styles.tag}>
-              <Ionicons name="mic" size={12} color={Colors.primary} />
+              <Ionicons name="mic" size={12} color="#0047AB" />
               <Text style={styles.tagText}>{collab.type}</Text>
             </View>
           </View>
@@ -201,7 +201,7 @@ export default function CollaborationScreen() {
             style={styles.emptyState}
             entering={FadeInUp.delay(200)}
           >
-            <Ionicons name="people" size={64} color={Colors.primary} />
+            <Ionicons name="people" size={64} color="#0047AB" />
             <Text style={styles.emptyTitle}>No collaborations found</Text>
             <Text style={styles.emptySubtitle}>
               {searchQuery ? 'Try adjusting your search terms' : 'Be the first to post a collaboration opportunity'}
@@ -221,7 +221,7 @@ export default function CollaborationScreen() {
           activeOpacity={0.8}
         >
           <LinearGradient
-            colors={[Colors.primary, Colors.secondary]}
+            colors={['#0047AB', '#4169E1']}
             style={styles.buttonGradient}
           >
             <Ionicons name="add" size={24} color={Colors.text.light} />
@@ -289,7 +289,7 @@ const styles = StyleSheet.create({
     width: 40,
     height: 40,
     borderRadius: 20,
-    backgroundColor: 'rgba(0,255,136,0.1)',
+    backgroundColor: 'rgba(0, 71, 171, 0.1)',
     alignItems: 'center',
     justifyContent: 'center',
     marginRight: Layout.spacing.sm,
@@ -330,7 +330,7 @@ const styles = StyleSheet.create({
   compensationContainer: {
     flexDirection: 'row',
     alignItems: 'center',
-    backgroundColor: 'rgba(0,255,136,0.1)',
+    backgroundColor: 'rgba(0, 71, 171, 0.1)',
     paddingHorizontal: Layout.spacing.md,
     paddingVertical: Layout.spacing.sm,
     borderRadius: Layout.borderRadius.medium,
@@ -340,7 +340,7 @@ const styles = StyleSheet.create({
   compensationText: {
     fontSize: Typography.fontSize.md,
     fontWeight: '600',
-    color: Colors.primary,
+    color: '#0047AB',
     marginLeft: Layout.spacing.xs,
   },
   tagsContainer: {
@@ -350,18 +350,18 @@ const styles = StyleSheet.create({
   tag: {
     flexDirection: 'row',
     alignItems: 'center',
-    backgroundColor: 'rgba(0,255,136,0.1)',
+    backgroundColor: 'rgba(0, 71, 171, 0.1)',
     paddingHorizontal: Layout.spacing.sm,
     paddingVertical: 6,
     borderRadius: Layout.borderRadius.pill,
     marginRight: Layout.spacing.sm,
     marginBottom: Layout.spacing.xs,
     borderWidth: 1,
-    borderColor: 'rgba(0,255,136,0.2)',
+    borderColor: 'rgba(0, 71, 171, 0.2)',
   },
   tagText: {
     fontSize: Typography.fontSize.xs,
-    color: Colors.primary,
+    color: '#0047AB',
     marginLeft: 4,
     fontWeight: '500',
   },

@@ -59,7 +59,7 @@ export default function SettingsScreen() {
             <Text style={styles.profileType}>Solo Artist</Text>
           </View>
           <TouchableOpacity style={styles.editButton}>
-            <Ionicons name="pencil" size={20} color={Colors.primary} />
+            <Ionicons name="pencil" size={20} color="#0047AB" />
           </TouchableOpacity>
         </View>
 
@@ -118,8 +118,8 @@ export default function SettingsScreen() {
             <Switch
               value={notificationsEnabled}
               onValueChange={setNotificationsEnabled}
-              trackColor={{ false: '#DDDDDD', true: `${Colors.primary}80` }}
-              thumbColor={notificationsEnabled ? Colors.primary : '#f4f3f4'}
+              trackColor={{ false: '#DDDDDD', true: 'rgba(0, 71, 171, 0.5)' }}
+              thumbColor={notificationsEnabled ? '#0047AB' : '#f4f3f4'}
             />
           </View>
           
@@ -133,8 +133,8 @@ export default function SettingsScreen() {
             <Switch
               value={darkModeEnabled}
               onValueChange={setDarkModeEnabled}
-              trackColor={{ false: '#DDDDDD', true: `${Colors.primary}80` }}
-              thumbColor={darkModeEnabled ? Colors.primary : '#f4f3f4'}
+              trackColor={{ false: '#DDDDDD', true: 'rgba(0, 71, 171, 0.5)' }}
+              thumbColor={darkModeEnabled ? '#0047AB' : '#f4f3f4'}
             />
           </View>
         </View>
@@ -208,7 +208,7 @@ const styles = StyleSheet.create({
     alignItems: 'center',
     justifyContent: 'center',
     borderWidth: 1,
-    borderColor: 'rgba(0,255,136,0.15)',
+    borderColor: 'rgba(0, 71, 171, 0.15)',
   },
   profileInfo: {
     flex: 1,
@@ -231,7 +231,7 @@ const styles = StyleSheet.create({
     alignItems: 'center',
     justifyContent: 'center',
     borderWidth: 1,
-    borderColor: 'rgba(0,255,136,0.15)',
+    borderColor: 'rgba(0, 71, 171, 0.15)',
   },
   profileImage: {
     width: 66,

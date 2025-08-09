@@ -4,60 +4,60 @@
  */
 
 /**
- * Color scheme for Apprechord - Professional Black & Green theme
+ * Color scheme for Apprechord - Professional Deep Navy & Black theme
  */
 
 export default {
-  primary: '#00FF88', // Vibrant green primary
-  secondary: '#00CC6A', // Darker green secondary
-  accent: '#00FF41', // Bright green accent
+  primary: '#0047AB', // Deep cobalt blue primary
+  secondary: '#001F3F', // Navy blue secondary
+  accent: '#4169E1', // Royal blue accent
   
   background: {
-    light: '#0A0A0A', // Dark black background
-    dark: '#000000', // Pure black for dark mode
+    light: '#121212', // Rich black for light mode
+    dark: '#050A30', // Deep navy for dark mode
   },
   
   text: {
     primary: '#FFFFFF', // White for primary text
-    secondary: '#CCCCCC', // Light gray for secondary text
+    secondary: '#B8C4DB', // Light blue-gray for secondary text
     light: '#FFFFFF', // White for text on dark backgrounds
-    dark: '#000000', // Black for text on light backgrounds
+    dark: '#FFFFFF', // White for text on all backgrounds
   },
   
   ui: {
-    success: '#00FF88', // Green for success
-    warning: '#FFD700', // Gold for warnings
-    error: '#FF4444', // Red for errors
-    info: '#00CC6A', // Green for info
+    success: '#2E8B57', // Sea green for success
+    warning: '#FFA500', // Orange for warnings
+    error: '#DC143C', // Crimson for errors
+    info: '#0047AB', // Cobalt blue for info
   },
   
-  // Gradient colors - black to green tones
+  // Gradient colors - black to navy
   gradient: {
     start: '#000000', // Pure black
-    middle: '#1A1A1A', // Dark gray
-    end: '#00FF88', // Vibrant green
+    middle: '#0C1445', // Very deep navy
+    end: '#0047AB', // Cobalt blue
   },
   
   // Tier colors
   tier: {
-    free: '#666666', // Gray
+    free: '#708090', // Slate gray
     silver: '#C0C0C0', // Silver
     gold: '#FFD700', // Gold
   },
   
   // Artistic accent colors for music elements
   artistic: {
-    vinyl: '#111111', // Near-black for vinyl records
+    vinyl: '#000000', // Black for vinyl records
     brass: '#FFD700', // Gold for brass instruments
     wood: '#8B4513', // Brown for wooden instruments
-    graffiti1: '#00FF88', // Green accent
-    graffiti2: '#00CC6A', // Darker green accent
+    graffiti1: '#0047AB', // Cobalt blue accent
+    graffiti2: '#001F3F', // Navy blue accent
   },
   
   // Glassmorphism
   glass: {
-    background: 'rgba(0, 255, 136, 0.1)', // Green-tinted glass
-    border: 'rgba(0, 255, 136, 0.2)', // Green border
-    shadow: 'rgba(0, 0, 0, 0.3)', // Dark shadow
+    background: 'rgba(0, 71, 171, 0.1)', // Blue-tinted glass
+    border: 'rgba(0, 71, 171, 0.2)', // Blue border
+    shadow: 'rgba(0, 0, 0, 0.4)', // Black shadow
   }
 };

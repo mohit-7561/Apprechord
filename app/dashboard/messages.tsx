@@ -100,7 +100,7 @@ export default function MessagesScreen() {
       <View style={styles.header}>
         <Text style={styles.headerTitle}>Messages</Text>
         <TouchableOpacity style={styles.headerButton}>
-          <Ionicons name="create" size={24} color={Colors.primary} />
+          <Ionicons name="create" size={24} color="#0047AB" />
         </TouchableOpacity>
       </View>
 
@@ -164,7 +164,7 @@ const styles = StyleSheet.create({
     alignItems: 'center',
     justifyContent: 'center',
     borderWidth: 1,
-    borderColor: 'rgba(0,255,136,0.15)',
+    borderColor: 'rgba(0, 71, 171, 0.15)',
   },
   searchContainer: {
     padding: Layout.spacing.md,
@@ -177,7 +177,7 @@ const styles = StyleSheet.create({
     paddingHorizontal: Layout.spacing.md,
     paddingVertical: Layout.spacing.sm,
     borderWidth: 1,
-    borderColor: 'rgba(0,255,136,0.15)',
+    borderColor: 'rgba(0, 71, 171, 0.15)',
   },
   searchInput: {
     flex: 1,
@@ -208,7 +208,7 @@ const styles = StyleSheet.create({
     width: 50,
     height: 50,
     borderRadius: 25,
-    backgroundColor: Colors.primary,
+    backgroundColor: '#0047AB',
     alignItems: 'center',
     justifyContent: 'center',
   },

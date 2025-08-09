@@ -166,10 +166,10 @@ export default function SignupDetailsScreen() {
   // Get the appropriate color based on user type
   const getUserTypeColor = () => {
     switch(userType) {
-      case 'solo': return Colors.primary;
-      case 'group': return Colors.secondary;
-      case 'non-artist': return Colors.accent;
-      default: return Colors.primary;
+      case 'solo': return '#0047AB'; // Cobalt blue
+      case 'group': return '#4169E1'; // Royal blue
+      case 'non-artist': return '#0047AB'; // Cobalt blue
+      default: return '#0047AB'; // Cobalt blue
     }
   };
 
@@ -317,8 +317,8 @@ export default function SignupDetailsScreen() {
               style={[styles.navButton, styles.prevButton]}
               onPress={prevStep}
             >
-              <Ionicons name="arrow-back" size={20} color={Colors.primary} />
-              <Text style={[styles.navButtonText, {color: Colors.primary}]}>Back</Text>
+              <Ionicons name="arrow-back" size={20} color="#0047AB" />
+              <Text style={[styles.navButtonText, {color: "#0047AB"}]}>Back</Text>
             </TouchableOpacity>
             
             <View style={styles.stepIndicator}>
@@ -382,8 +382,8 @@ export default function SignupDetailsScreen() {
               style={[styles.navButton, styles.prevButton]}
               onPress={prevStep}
             >
-              <Ionicons name="arrow-back" size={20} color={Colors.primary} />
-              <Text style={[styles.navButtonText, {color: Colors.primary}]}>Back</Text>
+              <Ionicons name="arrow-back" size={20} color="#0047AB" />
+              <Text style={[styles.navButtonText, {color: "#0047AB"}]}>Back</Text>
             </TouchableOpacity>
             
             <View style={styles.stepIndicator}>
@@ -471,8 +471,8 @@ export default function SignupDetailsScreen() {
               style={[styles.navButton, styles.prevButton]}
               onPress={prevStep}
             >
-              <Ionicons name="arrow-back" size={20} color={Colors.primary} />
-              <Text style={[styles.navButtonText, {color: Colors.primary}]}>Back</Text>
+              <Ionicons name="arrow-back" size={20} color="#0047AB" />
+              <Text style={[styles.navButtonText, {color: "#0047AB"}]}>Back</Text>
             </TouchableOpacity>
             
             <View style={styles.stepIndicator}>
@@ -557,8 +557,8 @@ export default function SignupDetailsScreen() {
               style={[styles.navButton, styles.prevButton]}
               onPress={prevStep}
             >
-              <Ionicons name="arrow-back" size={20} color={Colors.primary} />
-              <Text style={[styles.navButtonText, {color: Colors.primary}]}>Back</Text>
+              <Ionicons name="arrow-back" size={20} color="#0047AB" />
+              <Text style={[styles.navButtonText, {color: "#0047AB"}]}>Back</Text>
             </TouchableOpacity>
             
             <View style={styles.stepIndicator}>
@@ -618,8 +618,8 @@ export default function SignupDetailsScreen() {
               style={[styles.navButton, styles.prevButton]}
               onPress={prevStep}
             >
-              <Ionicons name="arrow-back" size={20} color={Colors.primary} />
-              <Text style={[styles.navButtonText, {color: Colors.primary}]}>Back</Text>
+              <Ionicons name="arrow-back" size={20} color="#0047AB" />
+              <Text style={[styles.navButtonText, {color: "#0047AB"}]}>Back</Text>
             </TouchableOpacity>
             
             <View style={styles.stepIndicator}>
@@ -1370,7 +1370,7 @@ export default function SignupDetailsScreen() {
   return (
     <SafeAreaView style={styles.container}>
       <LinearGradient
-        colors={[Colors.background.light, `${getUserTypeColor()}20`, Colors.background.light]}
+        colors={['#0A1929', '#0C1445', '#0A1929']}
         style={styles.backgroundGradient}
         start={{ x: 0, y: 0 }}
         end={{ x: 1, y: 1 }}
@@ -1384,7 +1384,9 @@ export default function SignupDetailsScreen() {
             entering={FadeInDown.duration(800)} 
             style={styles.header}
           >
-            <Ionicons name={getUserTypeIcon()} size={48} color={getUserTypeColor()} />
+            <View style={{ marginTop: 10 }}>
+              <Ionicons name={getUserTypeIcon()} size={48} color={getUserTypeColor()} />
+            </View>
             <Text style={styles.headerTitle}>
               {userType === 'solo' ? 'Solo Artist Details' : 
                userType === 'group' ? 'Group Artist Details' : 
@@ -1403,6 +1405,21 @@ export default function SignupDetailsScreen() {
           </View>
           </Animated.View>
 
+          {/* Moving Text Component */}
+          <Animated.View 
+            entering={FadeInUp.duration(600).delay(200)}
+            style={styles.movingTextContainer}
+          >
+            <Text style={styles.movingText}>
+              {userType === 'solo' 
+                ? "🎵 Connect with venues, find gigs, and showcase your talent to the world! 🎵"
+                : userType === 'group'
+                ? "🎸 Book venues, find new members, and manage your band's schedule! 🎸"
+                : "🏢 Post gig opportunities, find talented artists, and grow your business! 🏢"
+              }
+            </Text>
+          </Animated.View>
+
           {userType === 'solo' && renderSoloArtistFields()}
           {userType === 'group' && renderGroupArtistFields()}
           {userType === 'non-artist' && renderNonArtistFields()}
@@ -1415,7 +1432,7 @@ export default function SignupDetailsScreen() {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: Colors.background.light,
+    backgroundColor: '#0A1929', // Deep navy background
   },
   scrollContent: {
     flexGrow: 1,
@@ -1429,6 +1446,7 @@ const styles = StyleSheet.create({
     marginBottom: Layout.spacing.xl,
     backgroundColor: 'rgba(10, 10, 10, 0.98)', // Nearly black for header background
     padding: Layout.spacing.lg,
+    paddingTop: Layout.spacing.xl, // Increased top padding to move icon down
     borderRadius: Layout.borderRadius.large,
     shadowColor: Colors.glass.shadow,
     shadowOffset: { width: 0, height: 4 },
@@ -1454,7 +1472,7 @@ const styles = StyleSheet.create({
     shadowRadius: 12,
     elevation: 8,
     borderWidth: 1,
-    borderColor: 'rgba(0,255,136,0.15)', // Subtle green border
+    borderColor: 'rgba(0, 71, 171, 0.25)', // Subtle blue border
     margin: Layout.spacing.md,
   },
   inputContainer: {
@@ -1463,7 +1481,7 @@ const styles = StyleSheet.create({
   label: {
     fontSize: Typography.fontSize.lg,
     fontWeight: '600',
-    color: Colors.primary, // Green for labels
+    color: '#0047AB', // Cobalt blue for labels
     marginBottom: Layout.spacing.md,
     letterSpacing: 0.3,
   },
@@ -1475,7 +1493,7 @@ const styles = StyleSheet.create({
     paddingHorizontal: Layout.spacing.md,
     paddingVertical: Layout.spacing.sm,
     borderWidth: 1,
-    borderColor: 'rgba(0,255,136,0.15)', // Subtle green border
+    borderColor: 'rgba(0, 71, 171, 0.25)', // Subtle blue border
     shadowColor: Colors.glass.shadow,
     shadowOffset: { width: 0, height: 2 },
     shadowOpacity: 0.1,
@@ -1540,10 +1558,10 @@ const styles = StyleSheet.create({
   prevButton: {
     backgroundColor: 'rgba(10, 10, 10, 0.7)', // Dark transparent for back
     borderWidth: 1,
-    borderColor: Colors.primary, // Green border for back
+    borderColor: '#0047AB', // Cobalt blue border for back
   },
   nextButton: {
-    backgroundColor: Colors.primary,
+    backgroundColor: '#0047AB', // Cobalt blue
   },
   navButtonText: {
     fontSize: Typography.fontSize.sm, // Slightly smaller font
@@ -1571,8 +1589,25 @@ const styles = StyleSheet.create({
   },
   progressFill: {
     height: '100%',
-    backgroundColor: Colors.primary,
+    backgroundColor: '#0047AB', // Cobalt blue
     borderRadius: Layout.borderRadius.small,
+  },
+  movingTextContainer: {
+    backgroundColor: 'rgba(0, 71, 171, 0.1)',
+    borderRadius: Layout.borderRadius.large,
+    padding: Layout.spacing.md,
+    marginHorizontal: Layout.spacing.md,
+    marginBottom: Layout.spacing.lg,
+    borderWidth: 1,
+    borderColor: 'rgba(0, 71, 171, 0.2)',
+  },
+  movingText: {
+    fontSize: Typography.fontSize.md,
+    color: '#FFFFFF',
+    textAlign: 'center',
+    fontWeight: '500',
+    letterSpacing: 0.3,
+    lineHeight: 22,
   },
   sectionTitle: {
     fontSize: Typography.fontSize.xl,
@@ -1637,7 +1672,7 @@ const styles = StyleSheet.create({
     paddingHorizontal: Layout.spacing.lg,
     marginBottom: Layout.spacing.md,
     borderWidth: 1,
-    borderColor: 'rgba(0,255,136,0.15)', // Subtle green border
+    borderColor: 'rgba(0, 71, 171, 0.25)', // Subtle blue border
     shadowColor: Colors.glass.shadow,
     shadowOffset: { width: 0, height: 4 },
     shadowOpacity: 0.1,
@@ -1663,7 +1698,7 @@ const styles = StyleSheet.create({
     paddingHorizontal: Layout.spacing.lg,
     marginBottom: Layout.spacing.md,
     borderWidth: 1,
-    borderColor: 'rgba(0,255,136,0.15)', // Subtle green border
+    borderColor: 'rgba(0, 71, 171, 0.25)', // Subtle blue border
     shadowColor: Colors.glass.shadow,
     shadowOffset: { width: 0, height: 4 },
     shadowOpacity: 0.1,
@@ -1729,11 +1764,11 @@ const styles = StyleSheet.create({
     letterSpacing: 0.3,
   },
   selectedOption: {
-    backgroundColor: `${Colors.primary}15`,
-    borderColor: Colors.primary,
+    backgroundColor: 'rgba(0, 71, 171, 0.1)',
+    borderColor: '#0047AB',
     borderWidth: 2,
     transform: [{ scale: 1.02 }],
-    shadowColor: Colors.primary,
+    shadowColor: '#0047AB',
     shadowOffset: { width: 0, height: 2 },
     shadowOpacity: 0.2,
     shadowRadius: 4,
@@ -1762,7 +1797,7 @@ const styles = StyleSheet.create({
     paddingHorizontal: Layout.spacing.lg,
     marginBottom: Layout.spacing.md,
     borderWidth: 1,
-    borderColor: 'rgba(0,255,136,0.15)', // Subtle green border
+    borderColor: 'rgba(0, 71, 171, 0.25)', // Subtle blue border
     shadowColor: Colors.glass.shadow,
     shadowOffset: { width: 0, height: 4 },
     shadowOpacity: 0.1,
@@ -1792,7 +1827,7 @@ const styles = StyleSheet.create({
     paddingHorizontal: Layout.spacing.lg,
     marginBottom: Layout.spacing.md,
     borderWidth: 1,
-    borderColor: 'rgba(0,255,136,0.15)', // Subtle green border
+    borderColor: 'rgba(0, 71, 171, 0.25)', // Subtle blue border
     shadowColor: Colors.glass.shadow,
     shadowOffset: { width: 0, height: 4 },
     shadowOpacity: 0.1,
@@ -1816,7 +1851,7 @@ const styles = StyleSheet.create({
     paddingHorizontal: Layout.spacing.lg,
     marginBottom: Layout.spacing.md,
     borderWidth: 1,
-    borderColor: 'rgba(0,255,136,0.15)', // Subtle green border
+    borderColor: 'rgba(0, 71, 171, 0.25)', // Subtle blue border
     shadowColor: Colors.glass.shadow,
     shadowOffset: { width: 0, height: 4 },
     shadowOpacity: 0.1,
